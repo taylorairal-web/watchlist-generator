@@ -1,0 +1,6 @@
+run = "python replit_main.py"
+modules = ["python-3.10"]
+
+[packager]
+language = "python3"
+ignoredPaths = [".git", ".gitignore", "*.pyc"]
